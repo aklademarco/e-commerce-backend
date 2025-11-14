@@ -1,0 +1,33 @@
+meta {
+  name: post product
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/api/v1/products/product
+  body: multipartForm
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Treasure Tee (Matthew 6:21)",
+    "description": "The Treasure Tee Matthew 6:21 Edition is designed to remind you to place your heart where your true treasure lies. As you pursue your dreams and build your hustle, this scripture encourages you to stay grounded in purpose and align your work with what truly matters. Crafted with comfort and intention, this tee is perfect for entrepreneurs and visionaries who want their journey to reflect both faith and impact.",
+    "price": 150,
+    "category": "Apparel",
+    "in_Stock": true
+  }
+}
+
+body:multipart-form {
+  name: Treasure Tee (Psalm 27:1 NIV)
+  description: The Treasure Tee Psalm 27:1 Edition is created to remind you that the Lord is your light and your salvation, so you have nothing to fear. Made with comfort and purpose in mind, this tee speaks to dreamers, doers, and entrepreneurs who are determined to shine their light in the world.
+  price: 150
+  category: APPAREL
+  image1: @file(D:\e-commerce-shop\src\assets\images\image3.webp)
+}
+
+settings {
+  encodeUrl: true
+}

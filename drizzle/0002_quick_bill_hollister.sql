@@ -1,0 +1,1 @@
+ALTER TABLE "EM_products" ALTER COLUMN "sub_category" DROP NOT NULL;
